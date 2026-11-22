@@ -1,93 +1,132 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Noizy Lab | Photography / Videography</title>
-    
-    <meta name="description" content="Portfolio and social links for Noizy Lab">
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brandDark: '#0a0a0a',
-                        brandLight: '#eaeaea',
-                        brandMuted: '#888888',
-                        brandBorder: '#333333'
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-
-    <link rel="stylesheet" href="style.css">
-
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <meta name="description" content="Automotive photography and films by Noizy Lab Media LLC, including the Tuner Empire Alaska aftermovie.">
+  <title>Noizy Lab — Automotive photography and films</title>
+  <link rel="icon" href="photos/ppwhiteonblack.png">
+  <link rel="preload" as="font" type="font/ttf" href="fonts/barlow-condensed-semibold.ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="portfolio.js"></script>
 </head>
-<body class="antialiased min-h-screen flex flex-col items-center justify-center p-4 selection:bg-brandLight selection:text-brandDark">
-
-    <main id="main-content" class="w-full max-w-md mx-auto pt-12 pb-20 fade-in-up">
-        
-        <header class="flex flex-col items-center mb-5 text-center">
-            <div class="w-28 h-28 mb-5 rounded-full overflow-hidden border-2 border-brandBorder shadow-xl relative group">
-                <img src="photos/ppwhiteonblack.png" alt="Profile Picture" class="w-full h-full object-cover transition-transform duration-500">
-            </div>
-            
-            <h1 class="text-3xl font-semibold tracking-tight mb-2">Noizy Lab</h1>
-            <p class="text-brandMuted text-sm font-light tracking-wide uppercase letter-spacing-2">Photography / Videography</p>
-            <div class="mt-5 flex items-center justify-center gap-2">
-                <a href="mailto:noizylab@gmail.com" class="flex items-center justify-center w-12 h-12 rounded-full border border-white/10 bg-white/5 text-brandLight group no-underline" aria-label="Email Me">
-                    <i class="ph ph-envelope-simple text-xl transition-transform duration-300 group-hover:scale-110"></i>
-                </a>
-                <span class="font-medium tracking-wide text-sm text-brandLight">noizylab@gmail.com</span>
-            </div>
-        </header>
-
-        <section class="flex flex-col gap-4 w-full">
-            
-            <a href="https://www.youtube.com/@noizy_lab" target="_blank" rel="noopener noreferrer" class="link-card youtube flex items-center p-4 rounded-xl text-brandLight no-underline group">
-                <i class="ph ph-youtube-logo text-3xl transition-transform duration-300 group-hover:scale-110 group-hover:text-[#ff0000]"></i>
-                <span class="flex-grow text-center font-medium pr-8">YouTube</span>
-            </a>
-
-            <a href="https://instagram.com/noizy_lab" target="_blank" rel="noopener noreferrer" class="link-card instagram flex items-center p-4 rounded-xl text-brandLight no-underline group">
-                <i class="ph ph-instagram-logo text-3xl transition-transform duration-300 group-hover:scale-110 group-hover:text-[#E1306C]"></i>
-                <span class="flex-grow text-center font-medium pr-8">Instagram</span>
-            </a>
-
-            <a href="https://www.facebook.com/NoizyLab/" target="_blank" rel="noopener noreferrer" class="link-card facebook flex items-center p-4 rounded-xl text-brandLight no-underline group">
-                <i class="ph ph-facebook-logo text-3xl transition-transform duration-300 group-hover:scale-110 group-hover:text-[#1877F2]"></i>
-                <span class="flex-grow text-center font-medium pr-8">Facebook</span>
-            </a>
-
-            <a href="https://tiktok.com/@noizy_lab" target="_blank" rel="noopener noreferrer" class="link-card tiktok flex items-center p-4 rounded-xl text-brandLight no-underline group">
-                <i class="ph ph-tiktok-logo text-3xl transition-transform duration-300 group-hover:scale-110 group-hover:text-[#00f2fe]"></i>
-                <span class="flex-grow text-center font-medium pr-8">TikTok</span>
-            </a>
-
-        </section>
-
-        <footer class="mt-12 text-center">
-            <p class="text-[11px] text-brandMuted opacity-50 uppercase tracking-widest">© 2021 Noizy Lab Media LLC | All rights reserved</p>
-        </footer>
-
-    </main>
-
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            // Add slight delay for cinematic feel
-            setTimeout(() => {
-                document.getElementById('main-content').classList.add('visible');
-            }, 100);
-        });
-    </script>
+<body>
+  <a class="skip" href="#main">Skip to portfolio</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="#main" aria-label="Noizy Lab home">
+        <img src="photos/noizy-lab-wordmark.png" width="480" height="153" alt="">
+      </a>
+      <nav class="socials" aria-label="Social profiles">
+        <a href="https://www.youtube.com/@noizy_lab"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#brand-youtube"></use></svg><span>YouTube</span></a>
+        <a href="https://instagram.com/noizy_lab"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#brand-instagram"></use></svg><span>Instagram</span></a>
+        <a href="https://www.facebook.com/NoizyLab/"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#brand-facebook"></use></svg><span>Facebook</span></a>
+        <a href="https://tiktok.com/@noizy_lab"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#brand-tiktok"></use></svg><span>TikTok</span></a>
+      </nav>
+      <nav class="page-nav" aria-label="Main navigation"><a href="#films">Films</a><a href="#photography">Photography</a><a href="#contact">Contact</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="portfolio-title">
+      <div class="hero-copy">
+        <h1 id="portfolio-title">Automotive <br>photography <br>and films</h1>
+        <a class="hero-cta" href="#films">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#player-play"></use></svg>
+          <span>View selected films</span>
+        </a>
+      </div>
+      <img class="hero-image" src="photos/nsx-1440.jpg" srcset="photos/nsx-800.jpg 800w, photos/nsx-1440.jpg 1440w" sizes="(max-width: 46rem) 100vw, 61vw" width="1440" height="962" alt="A yellow NSX rounds a tree-lined road in low sunlight." fetchpriority="high">
+    </section>
+    <section class="films section" id="films" aria-labelledby="films-heading">
+      <div class="wrap">
+        <h2 id="films-heading">Selected films</h2>
+        <article class="feature">
+          <div class="poster"><img src="photos/tuner-empire.jpg" width="1280" height="720" loading="lazy" alt=""></div>
+          <div class="feature-copy">
+            <p class="kicker">Official aftermovie</p>
+            <h3>Tuner Empire <br>Alaska 2023</h3>
+            <a class="watch" href="https://youtu.be/pDmKcg0w6VM"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#player-play"></use></svg> Watch the aftermovie</a>
+          </div>
+        </article>
+        <div class="film-pair">
+          <article>
+            <div class="poster"><img src="photos/hot-import-nights.jpg" width="1280" height="720" loading="lazy" alt=""></div>
+            <h3>Hot Import Nights 2024</h3>
+            <p>Inside Sullivan Arena for Hot Import Nights in Anchorage.</p>
+            <a class="film-link" href="https://www.youtube.com/watch?v=GmmzGozswfo" aria-label="Watch Hot Import Nights 2024 on YouTube"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#player-play"></use></svg>Watch film</a>
+          </article>
+          <article>
+            <div class="poster"><img src="photos/rx7-transformation.jpg" width="1280" height="720" loading="lazy" alt=""></div>
+            <h3>RX7 Transformation</h3>
+            <p>Meticulous Auto Details wraps a Mazda RX-7 in white. Filmed and edited by Noizy Lab.</p>
+            <a class="film-link" href="https://www.youtube.com/watch?v=ZUWK5mMmCXU" aria-label="Watch RX7 Transformation on YouTube"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#player-play"></use></svg>Watch film</a>
+          </article>
+        </div>
+        <div class="section-end">
+          <a href="https://www.youtube.com/@noizy_lab"><span class="more-label">More films on YouTube</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="stills section" id="photography" aria-labelledby="gallery-heading">
+      <div class="wrap">
+        <h2 id="gallery-heading">Photography</h2>
+        <div class="gallery">
+          <figure>
+            <img src="photos/rx7-800.jpg" width="800" height="534" loading="lazy" alt="A white RX-7 in motion against blurred autumn foliage.">
+          </figure>
+          <figure>
+            <img src="photos/mr2-800.jpg" width="800" height="534" loading="lazy" alt="A blue MR2 with white wheels passes beneath an overpass at sunset.">
+          </figure>
+          <figure class="wide">
+            <img src="photos/nsx-1440.jpg" srcset="photos/nsx-800.jpg 800w, photos/nsx-1440.jpg 1440w" sizes="(min-width: 1550px) 1408px, 92vw" width="1440" height="962" loading="lazy" alt="Sunlight breaks through the trees alongside a yellow NSX.">
+          </figure>
+        </div>
+        <div class="section-end">
+          <a href="https://instagram.com/noizy_lab"><span class="more-label">More photography on Instagram</span> <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="contact">
+    <div class="wrap footer-main">
+      <section aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <div class="email-row">
+          <a class="email" href="mailto:noizylab@gmail.com">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#mail"></use></svg>
+            <span>noizylab@gmail.com</span>
+          </a>
+          <button type="button" class="copy-email" aria-label="Copy email address" title="Copy email address" hidden>
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#copy"></use></svg>
+          </button>
+        </div>
+        <p class="copy-status" role="status"></p>
+      </section>
+      <nav class="footer-follow" aria-labelledby="follow-heading">
+        <h2 id="follow-heading">Follow Noizy Lab</h2>
+        <div class="footer-socials">
+          <a href="https://www.youtube.com/@noizy_lab"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#brand-youtube"></use></svg><span>YouTube</span></a>
+          <a href="https://instagram.com/noizy_lab"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#brand-instagram"></use></svg><span>Instagram</span></a>
+          <a href="https://www.facebook.com/NoizyLab/"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#brand-facebook"></use></svg><span>Facebook</span></a>
+          <a href="https://tiktok.com/@noizy_lab"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#brand-tiktok"></use></svg><span>TikTok</span></a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-base">
+      <div class="wrap foot-line">
+        <div class="signature">
+          <img src="photos/ppwhiteonblack.png" width="56" height="56" alt="">
+          <div class="signature-text">
+            <p>© 2026 Noizy Lab Media LLC. All rights reserved.</p>
+            <p>Est. 2021</p>
+          </div>
+        </div>
+        <a class="back-top" href="#main">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
