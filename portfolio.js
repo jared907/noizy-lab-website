@@ -5,12 +5,20 @@ let framePending = false;
 
 function updateCurrentSection() {
   framePending = false;
-  const readingLine = mast.getBoundingClientRect().bottom + window.innerHeight * 0.22;
+  const mastBottom = mast.getBoundingClientRect().bottom;
+  const readingLine = mastBottom + window.innerHeight * 0.22;
   const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
   let current;
-  for (const section of sections) {
-    if (!atEnd && section.getBoundingClientRect().top > readingLine) break;
-    current = section;
+  if (atEnd) {
+    // Anchors near the footer can land at the same scroll position.
+    const target = sections.find(section => `#${section.id}` === window.location.hash);
+    const targetTop = target?.getBoundingClientRect().top;
+    current = targetTop >= mastBottom && targetTop < window.innerHeight ? target : sections.at(-1);
+  } else {
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top > readingLine) break;
+      current = section;
+    }
   }
   sectionLinks.forEach((link, index) => {
     if (sections[index] === current) link.setAttribute('aria-current', 'location');
@@ -26,6 +34,7 @@ function scheduleSectionUpdate() {
 
 window.addEventListener('scroll', scheduleSectionUpdate, { passive: true });
 window.addEventListener('resize', scheduleSectionUpdate);
+window.addEventListener('hashchange', scheduleSectionUpdate);
 window.addEventListener('pageshow', scheduleSectionUpdate);
 updateCurrentSection();
 

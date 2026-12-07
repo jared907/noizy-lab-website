@@ -13,6 +13,7 @@ PUBLIC_FILES = {
     "/photos/hot-import-nights.jpg", "/photos/rx7-transformation.jpg",
     "/photos/nsx-1440.jpg", "/photos/nsx-800.jpg",
     "/photos/rx7-800.jpg", "/photos/mr2-800.jpg",
+    "/products/car-show-board-builder.jpg",
 }
 
 
