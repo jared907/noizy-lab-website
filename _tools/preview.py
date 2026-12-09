@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_FILES = {
-    "/", "/index.html", "/style.css", "/portfolio.js", "/icons.svg",
+    "/", "/index.html", "/ads.txt", "/style.css", "/portfolio.js", "/icons.svg",
     "/fonts/barlow-condensed-semibold.ttf", "/fonts/OFL.txt",
     "/photos/noizy-lab-wordmark.png", "/photos/ppwhiteonblack.png", "/photos/tuner-empire.jpg",
     "/photos/hot-import-nights.jpg", "/photos/rx7-transformation.jpg",
